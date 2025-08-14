@@ -30,8 +30,8 @@
           <td>{{automovil.color}}</td>
           <td>{{automovil.version}}</td>
           <td>
-            <button type="button" class="btn btn-danger"><i class="bi bi-trash-fill"></i></button>
-            <button type="button" class="btn btn-warning"><i class="bi bi-pencil-square"></i></button>
+            <button type="button" class="btn btn-danger"><i class="bi bi-trash-fill" (click)="eliminarButton(automovil)"></i></button>
+            <button type="button" class="btn btn-warning" (click)="editarButton(automovil)"><i class="bi bi-pencil-square"></i></button>
           </td>
         </tr>
       }@empty {

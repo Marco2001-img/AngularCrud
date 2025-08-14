@@ -25,7 +25,7 @@ export class ServiceWSService {
   }
 
   EliminarAutomovil(automovil : Automovil): Observable<any>{
-    return this.http.delete(`${this.url}`, {body: automovil});
+    return this.http.delete(`${this.url}`+"/eliminar", {body: automovil});
   }
 
   buscarAutomovil(automovil: Automovil){
