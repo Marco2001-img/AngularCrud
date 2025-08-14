@@ -1,0 +1,44 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<div class="container">
+  <div class="card">
+    <div class="card-header"><h2>Lista de autos</h2></div>
+
+    <div class="card-body">
+      <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">MARCA</th>
+      <th scope="col">SUB_MARCA</th>
+      <th scope="col">MODELO</th>
+      <th scope="col">PRECIO</th>
+      <th scope="col">COLOR</th>
+      <th scope="col">VERSION</th>
+      <th scope="col">ACCIONES</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+      @for (automovil of autos; track automovil.idAutomovil){
+        <tr>
+          <td>{{automovil.idAutomovil}}</td>
+          <td>{{automovil.marca}}</td>
+          <td>{{automovil.subMarca}}</td>
+          <td>{{automovil.modelo}}</td>
+          <td>{{automovil.precio}}</td>
+          <td>{{automovil.color}}</td>
+          <td>{{automovil.version}}</td>
+          <td>
+            <button type="button" class="btn btn-danger"><i class="bi bi-trash-fill"></i></button>
+            <button type="button" class="btn btn-warning"><i class="bi bi-pencil-square"></i></button>
+          </td>
+        </tr>
+      }@empty {
+        <td colspan="7" style="text-align: center;">NO existen registros</td>
+      }
+  </tbody>
+</table>
+    </div>
+  </div>
+</div>

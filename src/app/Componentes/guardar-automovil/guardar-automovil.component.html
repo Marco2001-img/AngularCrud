@@ -1,0 +1,48 @@
+<div class="container">
+  <div class="card">
+    <div class="card-header">Nuevo Auto movil</div>
+    <div class="card-body">
+      <th>Ingresa los datos del nuevo automovil</th>
+      <form >
+        <div class="form-group">
+          <label for="idAutomovil">ID AUTOMOVIL</label>
+          <input type="text" name="idAutomovil" class="form-control" [(ngModel)]="automovil.idAutomovil">
+        </div>
+
+        <div class="form-group">
+          <label for="marca">MARCA</label>
+          <input type="text" name="marca" class="form-control" [(ngModel)]="automovil.marca">
+        </div>
+
+        <div class="form-group">
+          <label for="subMarca">SUBMARCA</label>
+          <input type="text" name="subMarca" class="form-control" [(ngModel)]="automovil.subMarca">
+        </div>
+
+        <div class="form-group">
+          <label for="modelo">MODELO</label>
+          <input type="text" name="modelo" class="form-control" [(ngModel)]="automovil.modelo">
+        </div>
+
+        <div class="form-group">
+          <label for="precio">PRECIO</label>
+          <input type="text" name="precio" class="form-control" [(ngModel)]="automovil.precio">
+        </div>
+
+        <div class="form-group">
+          <label for="color">COLOR</label>
+          <input type="text" name="color" class="form-control" [(ngModel)]="automovil.color">
+        </div>
+
+        <div class="form-group">
+          <label for="version">VERSION</label>
+          <input type="text" name="version" class="form-control" [(ngModel)]="automovil.version">
+        </div>
+
+        <div>
+          <button class="btn btn-success" (click)="GuardarAutomovil()">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
